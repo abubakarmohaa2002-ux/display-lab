@@ -1,0 +1,63 @@
+/*
+  🧠 PROJECT: Display Lab — block vs inline vs none
+*/
+
+/* STEP 1 — Basic page styling */
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+.page {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.demo {
+  background-color: #f8f8f8;
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+}
+
+/* STEP 2 — Show inline behavior (inline pills) */
+
+.pill--inline {
+  display: inline;
+  padding: 4px 10px;
+  border-radius: 20px;
+  background-color: #dbeafe;
+}
+
+/* STEP 3 — Show block behavior (block pills) */
+
+.pill--block {
+  display: block;
+  padding: 10px;
+  border-radius: 20px;
+  background-color: #dbeafe;
+  margin-top: 10px;
+}
+
+/* STEP 4 — display:none removes from layout */
+
+.banner {
+  display: none;
+}
+
+/* STEP 5 — Mini gallery boxes */
+
+.grid {
+  margin-top: 20px;
+}
+
+.grid .card {
+  background-color: #f3f4f6;
+  padding: 20px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
